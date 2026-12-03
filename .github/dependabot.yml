@@ -5,7 +5,7 @@
 
 version: 2
 updates:
-  - package-ecosystem: "Golang" # See documentation for possible values
+  - package-ecosystem: "gomod" # was "Golang", which Dependabot rejects (it never ran)
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
