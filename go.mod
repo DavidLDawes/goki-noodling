@@ -3,7 +3,7 @@ module virtualsoundnw.com/play/gogi3
 go 1.15
 
 require (
-	github.com/chewxy/math32 v1.0.6
+	github.com/chewxy/math32 v1.12.0
 	github.com/goki/gi v1.3.25
 	github.com/goki/ki v1.1.17
 	github.com/goki/mat32 v1.0.18
